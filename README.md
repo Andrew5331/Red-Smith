@@ -25,3 +25,15 @@ La solución integra una LAN/WLAN doméstica, Router 2, Router 7 como router de 
 Se utilizaron `ping`, `ipconfig`, `show ip route`, `show ip interface brief`, `show frame-relay pvc`, `show frame-relay map`, DNS, HTTP y Simulation Mode.
 
 La documentación detallada está organizada en las páginas de esta Wiki.
+
+## Contenido del repositorio
+
+- [Acta1_lab1.docx](./Acta1_lab1.docx) — planificación inicial y distribución de responsabilidades.
+- [Acta2_lab1.docx](./Acta2_lab1.docx) — implementación y solución de problemas.
+- [Acta3_lab1.docx](./Acta3_lab1.docx) — validación final y cierre.
+- [Red-Smith.pkt](./Red-Smith.pkt) — archivo de simulación de Cisco Packet Tracer.
+- [evidencias/](./evidencias) — capturas de pantalla de las pruebas de conectividad, DNS, HTTP y Simulation Mode.
+
+## Wiki
+
+Toda la documentación técnica ampliada (introducción, diseño, direccionamiento, protocolos, pruebas, Frame Relay, problemas y soluciones, actas, declaración de IA, referencias y conclusiones) está en la [Wiki de este repositorio](../../wiki).
