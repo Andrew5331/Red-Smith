@@ -31,7 +31,7 @@ La documentación detallada está organizada en las páginas de esta Wiki.
 - [Acta1_lab1.docx](./Acta1_lab1.docx) — planificación inicial y distribución de responsabilidades.
 - [Acta2_lab1.docx](./Acta2_lab1.docx) — implementación y solución de problemas.
 - [Acta3_lab1.docx](./Acta3_lab1.docx) — validación final y cierre.
-- [Red-Smith.pkt](./Red-Smith.pkt) — archivo de simulación de Cisco Packet Tracer.
+- [Taller_Smith.pkt](./Taller_Smith.pkt) — archivo de simulación de Cisco Packet Tracer.
 - [evidencias/](./evidencias) — capturas de pantalla de las pruebas de conectividad, DNS, HTTP y Simulation Mode.
 
 ## Wiki
